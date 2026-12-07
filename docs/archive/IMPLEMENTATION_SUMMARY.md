@@ -1,3 +1,5 @@
+> **Archived.** This file was moved from the repository root into `docs/archive/`. It is kept for history and may be out of date.
+
 # Implementation Summary: Vercel + Neon Deployment
 
 ## ✅ Completed Tasks
@@ -125,7 +127,7 @@ Your SQLite database has existing data that needs migration:
 - 0 contributors
 
 **Steps:**
-1. Export from SQLite (see `DEPLOYMENT.md` Step 1.2)
+1. Export from SQLite (see `../../DEPLOYMENT.md` Step 1.2)
 2. Import to Neon using SQL Editor
 3. Reset sequences for auto-increment IDs
 
@@ -147,7 +149,7 @@ cd app && npm install
 
 1. Log into Neon: https://neon.tech
 2. Run `scripts/neon-schema.sql` in SQL Editor
-3. Migrate data (see DEPLOYMENT.md)
+3. Migrate data (see `../../DEPLOYMENT.md`)
 4. Save connection string
 
 ### 3. Generate JWT Secret
@@ -179,7 +181,7 @@ vercel dev
    - `JWT_SECRET`
 4. Deploy!
 
-**Detailed instructions:** See `DEPLOYMENT.md`
+**Detailed instructions:** See `../../DEPLOYMENT.md`
 
 ---
 
@@ -240,8 +242,8 @@ vercel dev
 
 ## 📚 Documentation Created
 
-1. `DEPLOYMENT.md` - Comprehensive deployment guide
-2. `IMPLEMENTATION_SUMMARY.md` - This file
+1. `../../DEPLOYMENT.md` - Comprehensive deployment guide
+2. `docs/archive/IMPLEMENTATION_SUMMARY.md` - This file
 3. Inline code comments in all API files
 4. Environment variable examples
 
@@ -303,13 +305,13 @@ After deploying to Vercel:
 
 - **Vercel Docs**: https://vercel.com/docs
 - **Neon Docs**: https://neon.tech/docs
-- **Troubleshooting**: See `DEPLOYMENT.md` section
+- **Troubleshooting**: See `../../DEPLOYMENT.md` section
 - **API Logs**: Vercel Dashboard → Functions
 
 ---
 
 ## 🎉 You're Ready!
 
-Your Local Catch application is now configured for Vercel deployment with Neon PostgreSQL. Follow the steps in `DEPLOYMENT.md` to go live.
+Your Local Catch application is now configured for Vercel deployment with Neon PostgreSQL. Follow the steps in `../../DEPLOYMENT.md` to go live.
 
 **Estimated deployment time**: 30-45 minutes (including Neon setup and data migration)

@@ -1,3 +1,5 @@
+> **Archived.** This file was moved from the repository root into `docs/archive/`. It is kept for history and may be out of date.
+
 # Product Requirements Document
 
 ## Value Add Cost Calculator

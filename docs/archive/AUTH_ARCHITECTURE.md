@@ -1,3 +1,5 @@
+> **Archived.** This file was moved from the repository root into `docs/archive/`. It is kept for history and may be out of date.
+
 # Auth Architecture
 
 The application now uses Firebase Auth for browser sign-in while preserving the

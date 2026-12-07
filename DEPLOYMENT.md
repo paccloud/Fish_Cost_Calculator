@@ -224,8 +224,8 @@ project used by `FIREBASE_PROJECT_ID`.
 4. Confirm the remaining integration and environment variables match the
    intended Firebase and Neon projects.
 
-See `AUTH_ARCHITECTURE.md` for the current auth architecture and migration
-options.
+See `docs/archive/AUTH_ARCHITECTURE.md` for the auth architecture and migration
+options. That note is archived and may be out of date.
 
 ---
 
