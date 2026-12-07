@@ -20,7 +20,7 @@ provider. Firebase Auth was already in use, so no one signs up again.
   projects pause after a week idle, and it would change the sign-in system a
   third time.
 - **Keep Neon and delete the Express/SQLite backend** (the direction in
-  `AUDIT_REPORT.md` item 2.1): smallest change, but we'd still own API code,
+  `docs/archive/AUDIT_REPORT.md` item 2.1): smallest change, but we'd still own API code,
   token verification and a sync engine.
 - **Firebase SQL Connect** (proved in `dataconnect/`): needs a paid Cloud SQL
   instance; more than this app needs.
