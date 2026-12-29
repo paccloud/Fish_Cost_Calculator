@@ -20,6 +20,14 @@ This repo uses the default Matt Pocock engineering-skill triage labels. See `doc
 
 This repo uses a single-context domain-doc layout. See `docs/agents/domain.md`.
 
+### Decision skills
+
+Three project skills help decide whether a request fits Local Catch. They are a reconstruction inspired by poteto's Dec 28, 2026 post, not her skills.
+
+- `.claude/skills/design-principles/SKILL.md`: the recorded decision principles, each pointing at its source in `CONTEXT.md` or `docs/adr/`.
+- `.claude/skills/project-goals/SKILL.md`: how Ryan measures whether the app is working, and the parts and tests for each outcome.
+- `.claude/skills/empirical-research/SKILL.md`: checks a new request or idea against the other two with evidence from the repo, and asks Ryan when they don't settle it.
+
 ## Commands
 
 ### Development
